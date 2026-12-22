@@ -2,6 +2,7 @@
     {
         "id": 1,
         "title": "Leblanc Curry",
+        "image": "/data/images/leblanc-curry.jpg",
         "description": "Signature Japanese-style curry",
         "category": "Lunch & Dinner",
         "prepTime": 30,
@@ -53,6 +54,7 @@
     {
         "id": 2,
         "title": "Perfect Cup of Coffee",
+        "image": "/data/images/Coffee.jpg",
         "description": "A carefully brewed pour-over coffee made with freshly ground, top-quality coffee beans.",
         "category": "Drinks",
         "prepTime": 0,
@@ -76,6 +78,7 @@
     {
         "id": 3,
         "title": "Strawberry Cake",
+        "image": "/data/images/Strawberry-cake.jpg",
         "description": "A traditional sponge cake filled with sweet strawberries and whipped cream, featuring a strawberry heart in the centre.",
         "category": "Dessert",
         "prepTime": 105,
@@ -123,6 +126,7 @@
     {
         "id": 4,
         "title": "Peach Blue Mocktail",
+        "image": "/data/images/Peach-blue-mocktaill.jpg",
         "description": "A refreshing blue mocktail combining peach juice, blue curaçao syrup and yuzu juice, topped with club soda.",
         "category": "Drinks",
         "prepTime": 0,
@@ -144,6 +148,7 @@
     {
         "id": 5,
         "title": "Nikuman (Japanese Steamed Pork Buns)",
+        "image": "/data/images/Nikuman.jpg",
         "description": "Soft, fluffy Japanese steamed buns filled with seasoned ground pork, cabbage, shiitake mushrooms and ginger.",
         "category": "Dinner",
         "prepTime": 90,
@@ -189,6 +194,7 @@
     {
         "id": 6,
         "title": "Honey Castella Cake",
+        "image": "/data/images/Honey-Castella-Cake.jpg",
         "description": "A traditional Japanese sponge cake made with eggs, honey and bread flour. Light, delicate and chilled overnight for the perfect texture.",
         "category": "Dessert",
         "prepTime": 20,
@@ -218,6 +224,7 @@
     {
         "id": 7,
         "title": "Chicken Shoyu Ramen",
+        "image": "/data/images/Chicken Shoyu Ramen.jpg",
         "description": "Homemade chicken ramen with a rich chicken stock, seasoned tare, marinated soft-boiled eggs, sautéed shiitake mushrooms and traditional Japanese toppings.",
         "category": "Dinner",
         "prepTime": 0,
@@ -273,6 +280,101 @@
             "TO ASSEMBLE — 02. Remove the stock from the fridge and skim off the solidified fat from the top. Return the stock to a large saucepan and bring to a simmer. Drain the eggs and slice each of them in half. Line up your ramen bowls. You'll use about 1 tablespoon of tare for each 1 cup of stock, but start with 2 tablespoons of tare per bowl and adjust as needed.",
             "TO ASSEMBLE — 03. Working with one portion of noodles at a time, boil them according to the package instructions. Typically, you have to boil the fresh noodles for only about 2 minutes. While the noodles cook, ladle 2 to 3 cups of hot stock into a prepared ramen bowl. Use a spider strainer to scoop the cooked noodles out of the boiling water, allow them to drain for a few seconds, and then transfer them immediately to the ramen bowl. Top the ramen with a mound of mushrooms, the sliced egg, and then a big pinch of menma, beni shōga, and scallions. Finally, tuck a slice of nori behind one of the egg halves so it stands upright. Serve with shichimi togarashi and ra-yu chili oil on the side. Repeat the process with the remaining ramen elements."
         ]
-    }
+    },
+    {
+  "id": 8,
+  "title": "Blue Cheese Garden Salad",
+  "image": "/data/images/Blue-Cheese-Garden-Salad.jpg",
+  "description": "A fresh garden salad with crisp vegetables and a creamy homemade blue cheese dressing.",
+  "category": "Lunch",
+  "prepTime": 0,
+  "cookTime": 15,
+  "servings": 4,
+  "difficulty": "Easy",
+  "ingredients": [
+    "DRESSING:",
+    "¼ cup buttermilk",
+    "2 tablespoons sour cream",
+    "2 tablespoons Japanese mayonnaise",
+    "1 tablespoon rice vinegar",
+    "4 ounces mild blue cheese (such as Gorgonzola dolce)",
+    "Kosher salt",
+    "Black pepper",
+    "SALAD:",
+    "4 cups spring greens",
+    "4 cups crisp salad greens (chopped romaine, baby butter lettuce, iceberg, or a blend)",
+    "½ English cucumber",
+    "1 cup grape tomatoes",
+    "4 red radishes, scrubbed",
+    "1 large carrot, peeled"
+  ],
+  "instructions": [
+    "TO MAKE THE DRESSING: Whisk together the buttermilk, sour cream, mayonnaise, and rice vinegar in a small bowl until smooth. Crumble in the blue cheese and stir to combine. Season to taste with salt and black pepper. Place in a sealed container and keep chilled until ready to use. The dressing will last 3 or 4 days in the fridge, so feel free to make ahead.",
+    "TO MAKE THE SALAD: Rinse the greens well and spin in a salad mixer to dry. Rinse and scrub the cucumber, tomatoes, and radishes. Peel the cucumber in strips, leaving alternating strips of peeled and unpeeled cucumber.",
+    "Slice the cucumber into ¼-inch coins, halve the grape tomatoes, and thinly slice the radishes. Shred the carrot using the largest holes on a box grater. (If you don’t have a box grater, cut the carrot into thin matchsticks.)",
+    "Add the greens and remaining vegetables to a large bowl. Gently toss to combine, then divide among four salad bowls. Serve with the dressing."
+  ]
+},
+{
+  "id": 9,
+  "title": "Miso Chicken and Vegetable Stir Fry",
+  "image": "/data/images/miso-soup.jpg",
+  "description": "Tender marinated chicken cooked with fresh vegetables and a savoury miso sauce, served with steamed white rice.",
+  "category": "Dinner",
+  "prepTime": 60,
+  "cookTime": 25,
+  "servings": 4,
+  "difficulty": "Easy",
+  "ingredients": [
+    "1 pound boneless, skinless chicken breasts or thighs",
+    "3 tablespoons mirin, divided",
+    "3 tablespoons soy sauce, divided",
+    "2 tablespoons sake",
+    "2 tablespoons white miso paste",
+    "1 tablespoon sugar (or honey)",
+    "2 tablespoons neutral oil, such as canola, divided",
+    "1 cup roughly chopped cabbage leaves",
+    "1 cup broccoli florets",
+    "4 baby bok choy, rinsed well and ends trimmed",
+    "½ cup snow peas",
+    "4 scallions, thinly sliced (white and light green parts only)",
+    "Steamed white rice, for serving"
+  ],
+  "instructions": [
+    "Trim any excess fat from the chicken and cut into bite-size chunks. Slice against the grain to keep the chicken tender. Add the chicken to a sealable container, along with 1 tablespoon of mirin and 1 tablespoon of soy sauce. Mix to combine and evenly coat, then chill for at least 1 hour (up to 6 hours).",
+    "Stir the remaining mirin and soy sauce together with the sake, miso paste, and sugar in a small bowl until smooth. Set aside.",
+    "Heat 1 tablespoon oil in a large sauté pan or wok over medium-high heat until shimmering. Add the chicken in a single layer and let it sit undisturbed until golden, 2 to 3 minutes. Cook, stirring and tossing constantly, until cooked through and golden, 3 to 5 minutes longer. Transfer the cooked chicken to a heatproof bowl and set aside.",
+    "Return the pan to heat and add the remaining tablespoon of oil. Add the vegetables all at once, and cook, stirring and tossing constantly, until crisp-tender, 4 to 6 minutes. (The broccoli and snow peas will be bright green.)",
+    "Return the chicken to the pan, along with the prepared sauce from step 2. Cook, stirring to coat, and allow the alcohol to cook off, about 2 minutes longer. Serve immediately with steamed white rice."
+  ]
+},
+{
+  "id": 10,
+  "title": "Berry Ice Cream Parfaits",
+  "image": "/data/images/Parfaits.jpg",
+  "description": "Layered dessert parfaits made with fresh strawberries, blueberries, vanilla ice cream, chocolate and salted caramel syrup, whipped cream, and crunchy cornflakes.",
+  "category": "Dessert",
+  "prepTime": 30,
+  "cookTime": 285,
+  "servings": 4,
+  "difficulty": "Easy",
+  "ingredients": [
+    "½ cup heavy cream",
+    "2 teaspoons powdered sugar",
+    "⅓ cup cornflakes",
+    "½ pound strawberries, hulled and diced",
+    "½ pint blueberries",
+    "Chocolate syrup, for topping",
+    "1 pint vanilla ice cream",
+    "Salted caramel syrup, for topping",
+    "Whipped cream, for topping",
+    "Cornflakes, for topping",
+    "8 rolled wafer cookies"
+  ],
+  "instructions": [
+    "In a medium bowl, beat together the heavy cream and powdered sugar using a mixer on medium speed until soft peaks form.",
+    "To assemble, add 1 tablespoon of cornflakes to the bottom of each parfait cup. Top each with a quarter of the diced strawberries and a quarter of the blueberries. Drizzle with chocolate syrup, then top with scoops of ice cream (about ½ cup per parfait cup). Drizzle with salted caramel syrup. Top with dollops of whipped cream and sprinkle with cornflakes. Insert two wafer cookies at angles in each parfait cup. Serve immediately."
+  ]
+}
 
 ]
