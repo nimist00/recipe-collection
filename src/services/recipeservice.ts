@@ -1,5 +1,8 @@
 import type { Recipe } from "../types/Recipe";
 
+const delay = (milliseconds: number) =>
+    new Promise<void>((resolve) => setTimeout(resolve, milliseconds));
+
 export const getRecipes = async (): Promise<Recipe[]> => {
     const response = await fetch("/data/recipes.json");
 
@@ -11,3 +14,24 @@ export const getRecipes = async (): Promise<Recipe[]> => {
 
     return data;
 }
+
+export const createRecipe = async (
+    recipe: Recipe
+): Promise<Recipe> => {
+    await delay(300);
+    return recipe;
+};
+
+export const updateRecipe = async (
+    recipe: Recipe
+): Promise<Recipe> => {
+    await delay(300);
+    return recipe;
+};
+
+export const deleteRecipe = async (
+    id: number
+): Promise<number> => {
+    await delay(300);
+    return id;
+};
