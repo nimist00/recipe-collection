@@ -1,3 +1,4 @@
+import { useEffect } from "react";
 import { Routes, Route } from "react-router-dom";
 import Navbar from "./components/Navbar";
 import Home from "./pages/Home";
@@ -7,9 +8,16 @@ import AddRecipe from "./pages/AddRecipe";
 import EditRecipe from "./pages/EditRecipe";
 import Login from "./pages/Login";
 import NotFound from "./pages/NotFound";
+import { useRecipeStore } from "./store/recipeStore";
 import "./App.css";
 
 function App() {
+  const fetchRecipes = useRecipeStore(
+    (state) => state.fetchRecipes
+  );
+  useEffect(() => {
+    fetchRecipes();
+  }, [fetchRecipes]);
   return (
     <>
       <Navbar />
