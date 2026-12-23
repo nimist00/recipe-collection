@@ -317,35 +317,28 @@
 },
 {
   "id": 9,
-  "title": "Miso Chicken and Vegetable Stir Fry",
-  "image": "/data/images/miso-soup.jpg",
-  "description": "Tender marinated chicken cooked with fresh vegetables and a savoury miso sauce, served with steamed white rice.",
-  "category": "Dinner",
-  "prepTime": 60,
-  "cookTime": 25,
-  "servings": 4,
+  "title": "Onigiri",
+  "image": "/data/images/onigiri.jpg",
+  "description": "Classic Japanese handheld rice balls made from lightly salted rice, a savory filling, and crisp nori.",
+  "category": "Lunch",
+  "prepTime": 0,
+  "cookTime": 15,
+  "servings": 8,
   "difficulty": "Easy",
   "ingredients": [
-    "1 pound boneless, skinless chicken breasts or thighs",
-    "3 tablespoons mirin, divided",
-    "3 tablespoons soy sauce, divided",
-    "2 tablespoons sake",
-    "2 tablespoons white miso paste",
-    "1 tablespoon sugar (or honey)",
-    "2 tablespoons neutral oil, such as canola, divided",
-    "1 cup roughly chopped cabbage leaves",
-    "1 cup broccoli florets",
-    "4 baby bok choy, rinsed well and ends trimmed",
-    "½ cup snow peas",
-    "4 scallions, thinly sliced (white and light green parts only)",
-    "Steamed white rice, for serving"
+    "2 cups freshly cooked short-grain rice",
+    "Kosher salt",
+    "4 sheets nori",
+    "8 tablespoons filling of choice"
   ],
   "instructions": [
-    "Trim any excess fat from the chicken and cut into bite-size chunks. Slice against the grain to keep the chicken tender. Add the chicken to a sealable container, along with 1 tablespoon of mirin and 1 tablespoon of soy sauce. Mix to combine and evenly coat, then chill for at least 1 hour (up to 6 hours).",
-    "Stir the remaining mirin and soy sauce together with the sake, miso paste, and sugar in a small bowl until smooth. Set aside.",
-    "Heat 1 tablespoon oil in a large sauté pan or wok over medium-high heat until shimmering. Add the chicken in a single layer and let it sit undisturbed until golden, 2 to 3 minutes. Cook, stirring and tossing constantly, until cooked through and golden, 3 to 5 minutes longer. Transfer the cooked chicken to a heatproof bowl and set aside.",
-    "Return the pan to heat and add the remaining tablespoon of oil. Add the vegetables all at once, and cook, stirring and tossing constantly, until crisp-tender, 4 to 6 minutes. (The broccoli and snow peas will be bright green.)",
-    "Return the chicken to the pan, along with the prepared sauce from step 2. Cook, stirring to coat, and allow the alcohol to cook off, about 2 minutes longer. Serve immediately with steamed white rice."
+    "Place the freshly cooked rice in a large bowl and spread it out in  an even layer. Cover the bowl with a clean, damp towel. Cool the  rice until it can be handled safely—the rice should still be warm.",
+    "While the rice cools, fill a medium bowl with warm water, and  season with a generous amount of kosher salt. Stir to dissolve.  The water should taste fairly salty. The water serves two  purposes: It keeps the rice from sticking to your fingers and the mold, and it also seasons the rice. ",
+    "Trim the nori sheets so that they're as wide as the widest point of your onigiri mold and twice as long as the mold from tip to base.",
+    "Dip your hands and the onigiri mold into the salted water, then shake off the excess. Using your hands, scoop about ¼ cup of rice into the mold, packing it down with your hands. If at any point your hands start to feel sticky, dip them back into the water and then keep working.",
+    "Pack 1 tablespoon of filling onto the center of the rice, then add  another ¼ cup of rice. Use the flat part of the mold to pack  down the rice into a firm triangle, then push out the formed onigiri.",
+    "Place the onigiri on a piece of nori so that the tip meets one of the short edges of the nori. Fold the two upper corners of the nori onto the edges of the onigiri. Fold up the bottom half of the nori over the bare top of the onigiri, then fold the two remaining corners down onto the edges. Press to seal and then stand it upright.",
+    "Repeat steps 4 through 6 with the remaining rice and filling. Onigiri are best eaten the day they’re made because the rice tends to dry out in the fridge."
   ]
 },
 {
