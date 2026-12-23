@@ -1,4 +1,5 @@
 import type { Recipe } from "../types/Recipe";
+import { Link } from "react-router-dom";
 
 interface RecipeCardProps{
     recipe: Recipe;
@@ -13,7 +14,6 @@ const RecipeCard = ({ recipe }: RecipeCardProps) => {
                 </span>
 
                 <h3>{recipe.title}</h3>
-
                 <p>{recipe.description}</p>
 
                 {recipe.image && (
@@ -25,10 +25,12 @@ const RecipeCard = ({ recipe }: RecipeCardProps) => {
                     <span>Cook: {recipe.cookTime} mins</span>
                     <span>Servings: {recipe.servings}</span>
                 </div>
-
                 <p>
                     Difficulty: {recipe.difficulty}
                 </p>
+                <Link to={`/recipes/${recipe.id}`} className="view-recipe-link">
+                    View Recipe
+                </Link>
             </div>
         </article>
     );
