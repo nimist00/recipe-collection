@@ -83,3 +83,92 @@ main > p {
     grid-template-columns: 1fr;
   }
 }
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background-color: #fff4f7;
+  border-bottom: 1px solid #f0d5df;
+}
+
+.navbar-logo {
+  color: #b85c82;
+  font-size: 22px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.navbar-links {
+  display: flex;
+  gap: 25px;
+}
+
+.navbar-links a {
+  color: #49313b;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.navbar-links a:hover {
+  color: #b85c82;
+}
+
+
+.page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 30px 20px;
+}
+
+.page h1 {
+  color: #b85c82;
+}
+
+.page p {
+  color: #66555e;
+}
+
+
+.recipe-details section {
+  margin-top: 30px;
+}
+
+.recipe-details h2 {
+  color: #b85c82;
+}
+
+.recipe-details li {
+  margin-bottom: 10px;
+  color: #49313b;
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+    gap: 15px;
+    padding: 20px;
+  }
+
+  .navbar-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+}
+
+.view-recipe-link {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 10px 16px;
+  background-color: #b85c82;
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.view-recipe-link:hover {
+  background-color: #994567;
+}
