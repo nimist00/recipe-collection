@@ -1,6 +1,7 @@
 import type { Recipe } from "../types/Recipe";
 import { Link } from "react-router-dom";
 import { useRecipeStore } from "../store/recipeStore";
+import { useAuthStore } from "../store/authStore";
 
 interface RecipeCardProps {
   recipe: Recipe;
@@ -8,6 +9,7 @@ interface RecipeCardProps {
 
 const RecipeCard = ({ recipe }: RecipeCardProps) => {
   const removeRecipe = useRecipeStore((state) => state.removeRecipe);
+  const isAuthenticated = useAuthStore((state) => state.isAuthenticated);
 
   const handleDelete = async () => {
     const confirmed = window.confirm(
@@ -45,17 +47,24 @@ const RecipeCard = ({ recipe }: RecipeCardProps) => {
             View Recipe
           </Link>
 
-          <Link to={`/edit-recipe/${recipe.id}`} className="edit-recipe-link">
-            Edit
-          </Link>
+          {isAuthenticated && (
+            <>
+              <Link
+                to={`/edit-recipe/${recipe.id}`}
+                className="edit-recipe-link"
+              >
+                Edit
+              </Link>
 
-          <button
-            type="button"
-            className="delete-recipe-button"
-            onClick={handleDelete}
-          >
-            Delete
-          </button>
+              <button
+                type="button"
+                className="delete-recipe-button"
+                onClick={handleDelete}
+              >
+                Delete
+              </button>
+            </>
+          )}
         </div>
       </div>
     </article>

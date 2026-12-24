@@ -1,11 +1,14 @@
 import { Link, useParams } from "react-router-dom";
 import { useRecipeStore } from "../store/recipeStore";
+import { useAuthStore } from "../store/authStore";
 
 const RecipeDetails = () => {
   const { id } = useParams<{ id: string }>();
   const recipes = useRecipeStore((state) => state.recipes);
   const loading = useRecipeStore((state) => state.loading);
   const recipe = recipes.find((item) => item.id === Number(id));
+
+  const isAuthenticated = useAuthStore((state) => state.isAuthenticated);
 
   if (loading) {
     return <p>Loading recipe...</p>;
@@ -26,7 +29,11 @@ const RecipeDetails = () => {
       <p>{recipe.description}</p>
 
       {recipe.image && (
-        <img src={recipe.image} alt={recipe.title} className="recipe-details-image"/>
+        <img
+          src={recipe.image}
+          alt={recipe.title}
+          className="recipe-details-image"
+        />
       )}
 
       <div className="recipe-information">
@@ -56,10 +63,11 @@ const RecipeDetails = () => {
           ))}
         </ol>
       </section>
-
-      <Link to={`/edit-recipe/${recipe.id}`} className="edit-recipe-link">
-        Edit Recipe
-      </Link>
+      {isAuthenticated && (
+        <Link to={`/edit-recipe/${recipe.id}`} className="edit-recipe-link">
+          Edit Recipe
+        </Link>
+      )}
     </main>
   );
 };
