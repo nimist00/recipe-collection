@@ -1,39 +1,65 @@
 import type { Recipe } from "../types/Recipe";
 import { Link } from "react-router-dom";
+import { useRecipeStore } from "../store/recipeStore";
 
-interface RecipeCardProps{
-    recipe: Recipe;
+interface RecipeCardProps {
+  recipe: Recipe;
 }
 
 const RecipeCard = ({ recipe }: RecipeCardProps) => {
-    return (
-        <article className="recipe-card">
-            <div className="recipe-card-content">
-                <span className = "recipe-category">
-                    {recipe.category}
-                </span>
+  const removeRecipe = useRecipeStore((state) => state.removeRecipe);
 
-                <h3>{recipe.title}</h3>
-                <p>{recipe.description}</p>
-
-                {recipe.image && (
-                    <img className="recipe-image" src={recipe.image} alt={recipe.title} />
-                )}
-
-                <div className="recipe-information">
-                    <span>Prep: {recipe.prepTime} mins</span>
-                    <span>Cook: {recipe.cookTime} mins</span>
-                    <span>Servings: {recipe.servings}</span>
-                </div>
-                <p>
-                    Difficulty: {recipe.difficulty}
-                </p>
-                <Link to={`/recipes/${recipe.id}`} className="view-recipe-link">
-                    View Recipe
-                </Link>
-            </div>
-        </article>
+  const handleDelete = async () => {
+    const confirmed = window.confirm(
+      `Are you sure you want to delete "${recipe.title}"`,
     );
+
+    if (confirmed) {
+      try {
+        await removeRecipe(recipe.id);
+      } catch {
+        window.alert("Unable to delete the recipe.");
+      }
+    }
+  };
+  return (
+    <article className="recipe-card">
+      <div className="recipe-card-content">
+        <span className="recipe-category">{recipe.category}</span>
+
+        <h3>{recipe.title}</h3>
+        <p>{recipe.description}</p>
+
+        {recipe.image && (
+          <img className="recipe-image" src={recipe.image} alt={recipe.title} />
+        )}
+
+        <div className="recipe-information">
+          <span>Prep: {recipe.prepTime} mins</span>
+          <span>Cook: {recipe.cookTime} mins</span>
+          <span>Servings: {recipe.servings}</span>
+        </div>
+        <p>Difficulty: {recipe.difficulty}</p>
+        <div className="recipe-card-actions">
+          <Link to={`/recipes/${recipe.id}`} className="view-recipe-link">
+            View Recipe
+          </Link>
+
+          <Link to={`/edit-recipe/${recipe.id}`} className="edit-recipe-link">
+            Edit
+          </Link>
+
+          <button
+            type="button"
+            className="delete-recipe-button"
+            onClick={handleDelete}
+          >
+            Delete
+          </button>
+        </div>
+      </div>
+    </article>
+  );
 };
 
 export default RecipeCard;
