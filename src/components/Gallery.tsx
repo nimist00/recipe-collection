@@ -1,29 +1,14 @@
-import { useEffect, useState } from "react";
-import type { Recipe } from "../types/Recipe";
-import { getRecipes } from "../services/recipeservice";
+import { useState } from "react";
+import { useRecipeStore } from "../store/recipeStore";
 import RecipeCard from "./RecipeCard";
 import SearchBar from "./SearchBar";
 
 const Gallery = () => {
-  const [recipes, setRecipes] = useState<Recipe[]>([]);
+  const recipes = useRecipeStore((state) => state.recipes);
+  const loading = useRecipeStore((state) => state.loading);
+  const error = useRecipeStore((state) => state.error);
   const [searchTerm, setSearchTerm] = useState<string>("");
   const [selectedCategory, setSelectedCategory] = useState<string>("All");
-  const [loading, setLoading] = useState<boolean>(true);
-  const [error, setError] = useState<string | null>(null);
-
-  useEffect(() => {
-    const fetchRecipes = async () => {
-      try {
-        const data = await getRecipes();
-        setRecipes(data);
-      } catch {
-        setError("Unable to load recipes. Please try again.");
-      } finally {
-        setLoading(false);
-      }
-    };
-    fetchRecipes();
-  }, []);
 
   const filteredRecipes = recipes.filter((recipe) => {
     const matchesSearch =
@@ -31,8 +16,7 @@ const Gallery = () => {
       recipe.description.toLowerCase().includes(searchTerm.toLowerCase());
 
     const matchesCategory =
-      selectedCategory === "All" ||
-      recipe.category === selectedCategory;
+      selectedCategory === "All" || recipe.category === selectedCategory;
 
     return matchesSearch && matchesCategory;
   });
@@ -59,10 +43,7 @@ const Gallery = () => {
       <div className="recipe-gallery">
         {filteredRecipes.length > 0 ? (
           filteredRecipes.map((recipe) => (
-            <RecipeCard
-              key={recipe.id}
-              recipe={recipe}
-            />
+            <RecipeCard key={recipe.id} recipe={recipe} />
           ))
         ) : (
           <p className="no-recipes-message">
