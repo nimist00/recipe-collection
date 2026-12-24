@@ -84,38 +84,6 @@ main > p {
   }
 }
 
-.navbar {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 20px 40px;
-  background-color: #fff4f7;
-  border-bottom: 1px solid #f0d5df;
-}
-
-.navbar-logo {
-  color: #b85c82;
-  font-size: 22px;
-  font-weight: bold;
-  text-decoration: none;
-}
-
-.navbar-links {
-  display: flex;
-  gap: 25px;
-}
-
-.navbar-links a {
-  color: #49313b;
-  text-decoration: none;
-  font-weight: bold;
-}
-
-.navbar-links a:hover {
-  color: #b85c82;
-}
-
-
 .page {
   max-width: 1200px;
   margin: 0 auto;
@@ -142,20 +110,6 @@ main > p {
 .recipe-details li {
   margin-bottom: 10px;
   color: #49313b;
-}
-
-@media (max-width: 600px) {
-  .navbar {
-    flex-direction: column;
-    gap: 15px;
-    padding: 20px;
-  }
-
-  .navbar-links {
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 15px;
-  }
 }
 
 .view-recipe-link {
@@ -338,21 +292,83 @@ main > p {
   background-color: #e9b8c5;
 }
 
-.recipe-form input[type="url"] {
-  width: 100%;
-  padding: 12px;
-  border: 1px solid #e5c5d1;
-  border-radius: 7px;
-  background-color: white;
-}
-
-.recipe-form input[type="url"]:focus {
-  outline: 2px solid #b85c82;
-}
-
 .recipe-card-actions > * {
   padding: 10px 16px;
   border: none;
   border-radius: 8px;
   font: bold 14px/20px Arial, sans-serif;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  padding: 18px 30px;
+  background-color: #fff4f7;
+  border-bottom: 1px solid #f0d5df;
+}
+
+.navbar-logo {
+  color: #b85c82;
+  font-size: 22px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.navbar-links {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+.navbar-links a {
+  color: #49313b;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.navbar-links a:hover {
+  color: #b85c82;
+}
+
+.navbar-user {
+  color: #80616f;
+  font-size: 13px;
+}
+
+.logout-button {
+  padding: 9px 16px;
+  border: none;
+  border-radius: 8px;
+  background-color: #b85c82;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.logout-button:hover {
+  background-color: #994567;
+}
+
+.login-note {
+  text-align: center;
+  color: #80616f;
+  font-size: 13px;
+  margin: 15px auto;
+  max-width: 500px;
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 15px;
+  }
+
+  .navbar-links {
+    gap: 12px;
+  }
 }
