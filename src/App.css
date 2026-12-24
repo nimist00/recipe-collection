@@ -231,3 +231,128 @@ main > p {
     width: 100%;
   }
 }
+
+.recipe-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 650px;
+  margin: 30px auto;
+  padding: 25px;
+  background-color: #fff4f7;
+  border: 1px solid #f0d5df;
+  border-radius: 12px;
+}
+
+.recipe-form label {
+  color: #49313b;
+  font-weight: bold;
+}
+
+.recipe-form input,
+.recipe-form textarea,
+.recipe-form select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #e5c5d1;
+  border-radius: 7px;
+  background-color: white;
+  font-size: 15px;
+}
+
+.recipe-form textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.recipe-form input:focus,
+.recipe-form textarea:focus,
+.recipe-form select:focus {
+  outline: 2px solid #b85c82;
+}
+
+.recipe-form button {
+  padding: 13px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 8px;
+  background-color: #b85c82;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.recipe-form button:hover {
+  background-color: #994567;
+}
+
+.recipe-form button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.form-error {
+  color: #b42318;
+  font-weight: bold;
+}
+
+.recipe-card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  margin-top: 15px;
+}
+
+.recipe-card-actions .view-recipe-link,
+.recipe-card-actions .edit-recipe-link {
+  margin-top: 0;
+}
+
+.edit-recipe-link {
+  display: inline-block;
+  padding: 10px 16px;
+  background-color: #e7a6bf;
+  color: #49313b;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.edit-recipe-link:hover {
+  background-color: #d98ba9;
+}
+
+.delete-recipe-button {
+  padding: 10px 16px;
+  background-color: #f2d5dc;
+  color: #873c55;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.delete-recipe-button:hover {
+  background-color: #e9b8c5;
+}
+
+.recipe-form input[type="url"] {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #e5c5d1;
+  border-radius: 7px;
+  background-color: white;
+}
+
+.recipe-form input[type="url"]:focus {
+  outline: 2px solid #b85c82;
+}
+
+.recipe-card-actions > * {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  font: bold 14px/20px Arial, sans-serif;
+}
