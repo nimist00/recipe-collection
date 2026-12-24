@@ -1,51 +1,33 @@
-import { useEffect, useState } from "react";
-import { useParams } from "react-router-dom";
-
-import type { Recipe } from "../types/Recipe";
-import { getRecipes } from "../services/recipeservice";
+import { Link, useParams } from "react-router-dom";
+import { useRecipeStore } from "../store/recipeStore";
 
 const RecipeDetails = () => {
   const { id } = useParams<{ id: string }>();
-  const [recipe, setRecipe] = useState<Recipe | null>(null);
-  const [loading, setLoading] = useState<boolean>(true);
-  const [error, setError] = useState<string | null>(null);
-
-  useEffect(() => {
-    const fetchRecipe = async () => {
-      try {
-        const recipes = await getRecipes();
-
-        const selectedRecipe = recipes.find(
-          (item) => item.id === Number(id)
-        );
-
-        if (!selectedRecipe) {
-          setError("Recipe not found.");
-        } else {
-          setRecipe(selectedRecipe);
-        }
-      } catch {
-        setError("Unable to load this recipe.");
-      } finally {
-        setLoading(false);
-      }
-    };
-
-    fetchRecipe();
-  }, [id]);
+  const recipes = useRecipeStore((state) => state.recipes);
+  const loading = useRecipeStore((state) => state.loading);
+  const recipe = recipes.find((item) => item.id === Number(id));
 
   if (loading) {
     return <p>Loading recipe...</p>;
   }
 
-  if (error || !recipe) {
-    return <p>{error ?? "Recipe not found."}</p>;
+  if (!recipe) {
+    return (
+      <main className="page">
+        <h1>Recipe not found</h1>
+        <Link to="/recipes">Return to recipes</Link>
+      </main>
+    );
   }
 
   return (
     <main className="page recipe-details">
       <h1>{recipe.title}</h1>
       <p>{recipe.description}</p>
+
+      {recipe.image && (
+        <img src={recipe.image} alt={recipe.title} className="recipe-details-image"/>
+      )}
 
       <div className="recipe-information">
         <span>Category: {recipe.category}</span>
@@ -57,6 +39,7 @@ const RecipeDetails = () => {
 
       <section>
         <h2>Ingredients</h2>
+
         <ul>
           {recipe.ingredients.map((ingredient, index) => (
             <li key={index}>{ingredient}</li>
@@ -66,12 +49,17 @@ const RecipeDetails = () => {
 
       <section>
         <h2>Instructions</h2>
+
         <ol>
           {recipe.instructions.map((instruction, index) => (
             <li key={index}>{instruction}</li>
           ))}
         </ol>
       </section>
+
+      <Link to={`/edit-recipe/${recipe.id}`} className="edit-recipe-link">
+        Edit Recipe
+      </Link>
     </main>
   );
 };
