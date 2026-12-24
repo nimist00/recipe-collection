@@ -3,6 +3,7 @@ import { useNavigate } from "react-router-dom";
 import type { Recipe } from "../types/Recipe";
 import { useRecipeStore } from "../store/recipeStore";
 import ImagePicker from "../components/ImagePicker.tsx";
+import type { FormEvent } from "react";
 
 const AddRecipe = () => {
   const navigate = useNavigate();
@@ -23,7 +24,7 @@ const AddRecipe = () => {
   const [error, setError] = useState("");
   const [saving, setSaving] = useState(false);
 
-  const handleSubmit = async (event: React.FormEvent<HTMLFormElement>) => {
+  const handleSubmit = async (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
     setError("");
 
