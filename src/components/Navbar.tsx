@@ -3,11 +3,8 @@ import { useAuthStore } from "../store/authStore";
 
 const Navbar = () => {
   const navigate = useNavigate();
-
   const isAuthenticated = useAuthStore((state) => state.isAuthenticated);
-
   const userEmail = useAuthStore((state) => state.userEmail);
-
   const logout = useAuthStore((state) => state.logout);
 
   const handleLogout = () => {
@@ -26,6 +23,7 @@ const Navbar = () => {
         {isAuthenticated ? (
           <>
             <Link to="/add-recipe">Add Recipe</Link>
+            <Link to="/favourites">♥ Favourites</Link>
             <span className="navbar- user">{userEmail}</span>
 
             <button
