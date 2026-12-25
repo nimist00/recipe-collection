@@ -10,6 +10,7 @@ import EditRecipe from "./pages/EditRecipe";
 import Login from "./pages/Login";
 import NotFound from "./pages/NotFound";
 import { useRecipeStore } from "./store/recipeStore";
+import Favourites from "./pages/Favourites";
 import "./App.css";
 
 function App() {
@@ -33,6 +34,7 @@ function App() {
         <Route element= {<ProtectedRoute />}>
           <Route path="/add-recipe" element={<AddRecipe />} />
           <Route path="/edit-recipe/:id" element={<EditRecipe />} />
+          <Route path="/favourites" element={<Favourites />} />
         </Route>
         <Route path="*" element={<NotFound />} />
       </Routes>
