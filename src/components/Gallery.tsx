@@ -2,6 +2,7 @@ import { useState } from "react";
 import { useRecipeStore } from "../store/recipeStore";
 import RecipeCard from "./RecipeCard";
 import SearchBar from "./SearchBar";
+import Loading from "./Loading";
 
 const Gallery = () => {
   const recipes = useRecipeStore((state) => state.recipes);
@@ -22,7 +23,7 @@ const Gallery = () => {
   });
 
   if (loading) {
-    return <p>Loading recipes...</p>;
+    return <Loading />;
   }
 
   if (error) {
