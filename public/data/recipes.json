@@ -2,7 +2,7 @@
     {
         "id": 1,
         "title": "Leblanc Curry",
-        "image": "/data/images/leblanc-curry.jpg",
+        "image": "data/images/leblanc-curry.jpg",
         "description": "Signature Japanese-style curry",
         "category": "Lunch & Dinner",
         "prepTime": 30,
@@ -54,7 +54,7 @@
     {
         "id": 2,
         "title": "Perfect Cup of Coffee",
-        "image": "/data/images/Coffee.jpg",
+        "image": "data/images/Coffee.jpg",
         "description": "A carefully brewed pour-over coffee made with freshly ground, top-quality coffee beans.",
         "category": "Drinks",
         "prepTime": 0,
@@ -78,7 +78,7 @@
     {
         "id": 3,
         "title": "Strawberry Cake",
-        "image": "/data/images/Strawberry-cake.jpg",
+        "image": "data/images/Strawberry-cake.jpg",
         "description": "A traditional sponge cake filled with sweet strawberries and whipped cream, featuring a strawberry heart in the centre.",
         "category": "Dessert",
         "prepTime": 105,
@@ -126,7 +126,7 @@
     {
         "id": 4,
         "title": "Peach Blue Mocktail",
-        "image": "/data/images/Peach-blue-mocktaill.jpg",
+        "image": "data/images/Peach-blue-mocktaill.jpg",
         "description": "A refreshing blue mocktail combining peach juice, blue curaçao syrup and yuzu juice, topped with club soda.",
         "category": "Drinks",
         "prepTime": 0,
@@ -148,7 +148,7 @@
     {
         "id": 5,
         "title": "Nikuman (Japanese Steamed Pork Buns)",
-        "image": "/data/images/Nikuman.jpg",
+        "image": "data/images/Nikuman.jpg",
         "description": "Soft, fluffy Japanese steamed buns filled with seasoned ground pork, cabbage, shiitake mushrooms and ginger.",
         "category": "Dinner",
         "prepTime": 90,
@@ -194,7 +194,7 @@
     {
         "id": 6,
         "title": "Honey Castella Cake",
-        "image": "/data/images/Honey-Castella-Cake.jpg",
+        "image": "data/images/Honey-Castella-Cake.jpg",
         "description": "A traditional Japanese sponge cake made with eggs, honey and bread flour. Light, delicate and chilled overnight for the perfect texture.",
         "category": "Dessert",
         "prepTime": 20,
@@ -224,7 +224,7 @@
     {
         "id": 7,
         "title": "Chicken Shoyu Ramen",
-        "image": "/data/images/Chicken Shoyu Ramen.jpg",
+        "image": "data/images/Chicken Shoyu Ramen.jpg",
         "description": "Homemade chicken ramen with a rich chicken stock, seasoned tare, marinated soft-boiled eggs, sautéed shiitake mushrooms and traditional Japanese toppings.",
         "category": "Dinner",
         "prepTime": 0,
@@ -284,7 +284,7 @@
     {
   "id": 8,
   "title": "Blue Cheese Garden Salad",
-  "image": "/data/images/Blue-Cheese-Garden-Salad.jpg",
+  "image": "data/images/Blue-Cheese-Garden-Salad.jpg",
   "description": "A fresh garden salad with crisp vegetables and a creamy homemade blue cheese dressing.",
   "category": "Lunch",
   "prepTime": 0,
@@ -318,7 +318,7 @@
 {
   "id": 9,
   "title": "Onigiri",
-  "image": "/data/images/onigiri.jpg",
+  "image": "data/images/onigiri.jpg",
   "description": "Classic Japanese handheld rice balls made from lightly salted rice, a savory filling, and crisp nori.",
   "category": "Lunch",
   "prepTime": 0,
@@ -344,7 +344,7 @@
 {
   "id": 10,
   "title": "Berry Ice Cream Parfaits",
-  "image": "/data/images/Parfaits.jpg",
+  "image": "data/images/Parfaits.jpg",
   "description": "Layered dessert parfaits made with fresh strawberries, blueberries, vanilla ice cream, chocolate and salted caramel syrup, whipped cream, and crunchy cornflakes.",
   "category": "Dessert",
   "prepTime": 30,

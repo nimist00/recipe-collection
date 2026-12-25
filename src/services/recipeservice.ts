@@ -4,7 +4,7 @@ const delay = (milliseconds: number) =>
     new Promise<void>((resolve) => setTimeout(resolve, milliseconds));
 
 export const getRecipes = async (): Promise<Recipe[]> => {
-    const response = await fetch("/data/recipes.json");
+    const response = await fetch(`${import.meta.env.BASE_URL}data/recipes.json`);
 
     if (!response.ok) {
         throw new Error("Failed to fetch recipes");    
