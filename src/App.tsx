@@ -27,8 +27,6 @@ function App() {
         <Route path="/" element={<Home />} />
         <Route path="/recipes" element={<Recipes />} />
         <Route path="/recipes/:id" element={<RecipeDetails />} />
-        <Route path="/add-recipe" element={<AddRecipe />} />
-        <Route path="/edit-recipe/:id" element={<EditRecipe />} />
         <Route path="/login" element={<Login />} />
 
         <Route element= {<ProtectedRoute />}>
