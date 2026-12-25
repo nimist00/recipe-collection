@@ -49,18 +49,18 @@ const RecipeCard = ({ recipe }: RecipeCardProps) => {
           <Link to={`/recipes/${recipe.id}`} className="view-recipe-link">
             View Recipe
           </Link>
-        {isAuthenticated && (
-          <button 
-          type="button"
-          className={`favourite-button ${
-            isFavourite ? "is-favourite" : ""
-          }`}
-          onClick={() => toggleFavourite(recipe.id)}
-          aria-pressed={isFavourite}
-          >
-            {isFavourite ? "♥ Favourited" : "♡ Add to Favourites"}
-          </button>
-        )}
+          {isAuthenticated && (
+            <button
+              type="button"
+              className={`favourite-button ${
+                isFavourite ? "is-favourite" : ""
+              }`}
+              onClick={() => toggleFavourite(recipe.id)}
+              aria-pressed={isFavourite}
+            >
+              {isFavourite ? "♥ Favourited" : "♡ Add to Favourites"}
+            </button>
+          )}
           {isAuthenticated && (
             <>
               <Link
