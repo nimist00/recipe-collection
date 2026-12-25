@@ -24,7 +24,7 @@ const Navbar = () => {
           <>
             <Link to="/add-recipe">Add Recipe</Link>
             <Link to="/favourites">♥ Favourites</Link>
-            <span className="navbar- user">{userEmail}</span>
+            <span className="navbar-user">{userEmail}</span>
 
             <button
               type="button"
