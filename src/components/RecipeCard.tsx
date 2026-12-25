@@ -9,6 +9,9 @@ interface RecipeCardProps {
 
 const RecipeCard = ({ recipe }: RecipeCardProps) => {
   const removeRecipe = useRecipeStore((state) => state.removeRecipe);
+  const favouriteIds = useRecipeStore((state) => state.favouriteIds);
+  const toggleFavourite = useRecipeStore((state) => state.toggleFavourite);
+  const isFavourite = favouriteIds.includes(recipe.id);
   const isAuthenticated = useAuthStore((state) => state.isAuthenticated);
 
   const handleDelete = async () => {
@@ -46,6 +49,17 @@ const RecipeCard = ({ recipe }: RecipeCardProps) => {
           <Link to={`/recipes/${recipe.id}`} className="view-recipe-link">
             View Recipe
           </Link>
+
+          <button 
+          type="button"
+          className={`favourite-button ${
+            isFavourite ? "is-favourite" : ""
+          }`}
+          onClick={() => toggleFavourite(recipe.id)}
+          aria-pressed={isFavourite}
+          >
+            {isFavourite ? "♥ Favourited" : "♡ Add to Favourites"}
+          </button>
 
           {isAuthenticated && (
             <>
