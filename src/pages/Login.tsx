@@ -99,7 +99,7 @@ const Login = () => {
       </form>
 
       <p className="login-note">
-        You can use any valid emial address and a password containing at least 6 characters.
+        You can use any valid email address and a password containing at least 6 characters.
       </p>
     </main>
   );
