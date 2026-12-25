@@ -11,6 +11,7 @@ import Login from "./pages/Login";
 import NotFound from "./pages/NotFound";
 import { useRecipeStore } from "./store/recipeStore";
 import Favourites from "./pages/Favourites";
+import Footer from "./components/Footer";
 import "./App.css";
 
 function App() {
@@ -36,6 +37,7 @@ function App() {
         </Route>
         <Route path="*" element={<NotFound />} />
       </Routes>
+      <Footer />
     </>
   );
 }
