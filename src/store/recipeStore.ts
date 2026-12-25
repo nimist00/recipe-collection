@@ -1,6 +1,7 @@
 import { create } from "zustand";
 import type { Recipe } from "../types/Recipe";
 import { getRecipes, createRecipe, updateRecipe, deleteRecipe } from "../services/recipeservice";
+import Favourites from "../pages/Favourites";
 
 interface RecipeStore {
   recipes: Recipe[];
@@ -61,6 +62,9 @@ export const useRecipeStore = create<RecipeStore>((set, get) => ({
     set((state) => ({
       recipes: state.recipes.filter(
         (recipe) => recipe.id !== deletedId
+      ),
+      favouriteIds: state.favouriteIds.filter(
+        (favouriteId) => favouriteId !== deletedId
       ),
     }));
   },
