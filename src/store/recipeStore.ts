@@ -7,11 +7,12 @@ interface RecipeStore {
   loading: boolean;
   error: string | null;
   hasLoaded: boolean;
-
+  favouriteIds: number[];
   fetchRecipes: () => Promise<void>;
   addRecipe: (recipe: Recipe) => Promise<void>;
   editRecipe: (recipe: Recipe) => Promise<void>;
   removeRecipe: (id: number) => Promise<void>;
+  toggleFavourite: (id: number) => void;
 }
 
 export const useRecipeStore = create<RecipeStore>((set, get) => ({
@@ -19,6 +20,7 @@ export const useRecipeStore = create<RecipeStore>((set, get) => ({
   loading: false,
   error: null,
   hasLoaded: false,
+  favouriteIds: [],
 
   fetchRecipes: async () => {
     if (get().hasLoaded) return;
@@ -62,4 +64,14 @@ export const useRecipeStore = create<RecipeStore>((set, get) => ({
       ),
     }));
   },
+
+  toggleFavourite: (id) => {
+  set((state) => ({
+    favouriteIds: state.favouriteIds.includes(id)
+      ? state.favouriteIds.filter(
+          (favouriteId) => favouriteId !== id
+        )
+      : [...state.favouriteIds, id],
+  }));
+},
 }));
