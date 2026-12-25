@@ -421,3 +421,91 @@ main > p {
   color: #66555e;
   margin-bottom: 20px;
 }
+
+@media (max-width: 900px) {
+  .recipe-gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+  }
+
+  .page {
+    padding: 22px;
+  }
+}
+
+@media (max-width: 600px) {
+  .page {
+    padding: 15px;
+  }
+
+  .recipe-gallery {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .recipe-card {
+    padding: 12px;
+  }
+
+  .recipe-card-image {
+    height: 190px;
+  }
+
+  .recipe-card-actions {
+    gap: 10px;
+  }
+
+  .recipe-card-actions a,
+  .recipe-card-actions button {
+    padding: 10px 13px;
+    font-size: 13px;
+  }
+
+  .recipe-form {
+    padding: 18px;
+  }
+
+  .recipe-details-image {
+    max-height: 260px;
+  }
+
+  .navbar {
+    padding: 15px;
+  }
+
+  .navbar-links {
+    gap: 12px;
+  }
+
+  h1 {
+    font-size: 26px;
+  }
+
+  h2 {
+    font-size: 22px;
+  }
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: 3px solid #873c68;
+  outline-offset: 3px;
+}
+
+button {
+  cursor: pointer;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
