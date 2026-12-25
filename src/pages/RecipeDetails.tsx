@@ -1,6 +1,7 @@
 import { Link, useParams } from "react-router-dom";
 import { useRecipeStore } from "../store/recipeStore";
 import { useAuthStore } from "../store/authStore";
+import Loading from "../components/Loading";
 
 const RecipeDetails = () => {
   const { id } = useParams<{ id: string }>();
@@ -11,7 +12,7 @@ const RecipeDetails = () => {
   const isAuthenticated = useAuthStore((state) => state.isAuthenticated);
 
   if (loading) {
-    return <p>Loading recipe...</p>;
+    return <Loading />;
   }
 
   if (!recipe) {

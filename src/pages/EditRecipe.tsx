@@ -4,11 +4,13 @@ import { useNavigate, useParams } from "react-router-dom";
 import type { Recipe } from "../types/Recipe";
 import { useRecipeStore } from "../store/recipeStore";
 import ImagePicker from "../components/ImagePicker.tsx";
+import Loading from "../components/Loading"; 
 
 const EditRecipe = () => {
   const { id } = useParams<{ id: string }>();
   const navigate = useNavigate();
   const recipes = useRecipeStore((state) => state.recipes);
+  const loading = useRecipeStore((state) => state.loading);
   const editRecipe = useRecipeStore((state) => state.editRecipe);
   const recipe = recipes.find((item) => item.id === Number(id));
 
@@ -39,6 +41,10 @@ const EditRecipe = () => {
       setInstructions(recipe.instructions.join("\n"));
     }
   }, [recipe]);
+
+  if (loading) {
+    return <Loading />;
+  }
 
   if (!recipe) {
     return (
