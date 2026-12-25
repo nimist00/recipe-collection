@@ -509,3 +509,16 @@ button {
     transition-duration: 0.01ms !important;
   }
 }
+
+.footer {
+  margin-top: 40px;
+  background: #fff4f7;
+  border-top: 1px solid #f0d5df;
+}
+
+.loading,
+.footer {
+  text-align: center;
+  color: #80616f;
+  padding: 20px;
+}
