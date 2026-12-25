@@ -372,3 +372,52 @@ main > p {
     gap: 12px;
   }
 }
+
+.recipe-card-actions .favourite-button {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 42px;
+  padding: 10px 18px;
+  border: 1px solid #e7b4c5;
+  border-radius: 9px;
+  background-color: #fff0f4;
+  color: #a34e70;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.recipe-card-actions .favourite-button:hover {
+  background-color: #f8dce6;
+  transform: translateY(-2px);
+}
+
+.recipe-card-actions .favourite-button.is-favourite {
+  background-color: #b85c82;
+  color: white;
+  border-color: #b85c82;
+}
+
+.recipe-card-actions .favourite-button.is-favourite:hover {
+  background-color: #994567;
+}
+
+.empty-favourites {
+  max-width: 550px;
+  margin: 40px auto;
+  padding: 35px 20px;
+  text-align: center;
+  background-color: #fff4f7;
+  border-radius: 12px;
+}
+
+.empty-favourites h2 {
+  color: #b85c82;
+}
+
+.empty-favourites p {
+  color: #66555e;
+  margin-bottom: 20px;
+}
