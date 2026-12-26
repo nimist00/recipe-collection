@@ -522,3 +522,59 @@ button {
   color: #80616f;
   padding: 20px;
 }
+
+.page.recipe-details {
+  max-width: 800px;
+}
+
+.recipe-details > p {
+  text-align: center;
+  line-height: 1.6;
+}
+
+.recipe-details .recipe-details-image {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  max-height: none;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(184, 92, 130, 0.25);
+}
+
+.recipe-details .recipe-information {
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.recipe-details .recipe-information span {
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: #fde4ed;
+  color: #873c55;
+  font-weight: bold;
+}
+
+.recipe-details section {
+  padding: 20px 28px;
+  border: 1px solid #f0d5df;
+  border-radius: 16px;
+  background: #fff4f7;
+  line-height: 1.6;
+}
+
+.recipe-details section h2 {
+  margin-top: 0;
+}
+
+.recipe-details li::marker {
+  color: #b85c82;
+  font-weight: bold;
+}
+
+.recipe-details > .edit-recipe-link {
+  display: block;
+  width: fit-content;
+  margin: 24px auto 0;
+}
