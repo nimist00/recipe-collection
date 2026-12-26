@@ -5,4 +5,11 @@ import { defineConfig } from 'vite'
 export default defineConfig({
   base: "/recipe-collection/",
   plugins: [react()],
+
+  test: {
+    globals: true,
+    environment: "jsdom",
+    setupFiles: "./src/test/setup.ts",
+    css: true,
+  },
 })
